@@ -1,5 +1,10 @@
 # RoomShift
 
+**Live app:** [Open RoomShift](https://roomshift-phi.vercel.app)
+
+**Videos:** [Hackathon demo (2:19)](RoomShift-Hackathon-Final.mp4) · [Button-by-button walkthrough (1:04)](RoomShift-Button-Walkthrough.mp4)
+
+
 **Plans change. Access shouldn't.** An accessibility-first room scheduling agent for a synthetic campus.
 
 ## Problem
