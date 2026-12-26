@@ -1,0 +1,1 @@
+{"name":"roomshift","version":"0.1.0","type":"module","private":true,"scripts":{"train":"node ml/train.mjs","test":"node --test tests/*.test.mjs","start":"node server.mjs"}}
